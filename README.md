@@ -1,33 +1,40 @@
-<p align="center"><strong>ELIM PLAY</strong></p>
+<a href="https://elimplay.pages.dev"><img src="assets/elim-play-hero-20261203.png" width="100%" alt="Elim Play. They know. You guess. A word game for the whole room. Beside the headline, a phone shows a round in play: your own word hidden as three question marks, Bada's word Penguin, the players and spectators, and a Make a guess button."></a>
 
-<h1 align="center">They know. You guess.</h1>
+<p align="center"><b>A word-guessing game for two players and a room of spectators, made for a youth outreach festival.<br>Everyone can see your word except you. Ask, follow the clues, then guess.</b></p>
 
-<p align="center">A guessing game for a room: two players each carry a word only they cannot see, the questions are asked out loud, and the whole room watches both words.</p>
+<p align="center"><a href="https://elimplay.pages.dev"><b>Play in your browser →</b></a> · <a href="assets/elim-play-film-20261203.mp4">Watch the 23-second film</a> · <a href="assets/elim-play-film-20261203-9x16.mp4">Vertical cut</a> · <a href="assets/elim-play-poster-20261203.png">Poster</a></p>
 
-<p align="center"><a href="https://elimplay.pages.dev"><b>Play Elim Play →</b></a></p>
+<p align="center"><a href="assets/elim-play-film-20261203.mp4"><img src="assets/elim-play-teaser-20261203.gif" width="100%" alt="Six seconds of the film: a guess, Giraffe, is sent from the dialog, and the round ends with both words revealed and the wins counted."></a></p>
 
-<p align="center"><a href="assets/elim-play-promo-20261114.mp4"><img src="assets/elim-play-promo-20261114.gif" alt="Elim Play film, the game table seen from above: real pieces of each phone's screen are dealt and stamped, a topic is voted, each player writes the other's word while their own reads ???, one player guesses, the other judges, and the game's own reveal turns both cards: Giraffe and Penguin." width="100%"></a></p>
+## Everyone gets a vote
 
-<p align="center"><sub>One round played on the game's own server in a local run by made-up players (Haneul, Bada and Byeol), in the English interface, on 14 November 2026. The reveal is the game's own animation, stepped frame by frame.</sub><br><a href="assets/elim-play-promo-20261114.mp4">Watch the full film</a> · <a href="assets/elim-play-promo-20261114-poster.png">Still frame</a> · <a href="assets/elim-play-promo-20261114-manifest.json">Capture details</a></p>
+<img src="assets/elim-play-feature-1-20261203.png" width="100%" alt="Everyone gets a vote. The lobby with host controls and spectators, and the topic vote: What shall we guess this round? with Animals, Food and drinks, Everyday objects, Jobs, Places and Transport, and the votes so far.">
 
-## Everyone knows but you
+The host opens a room and shares its code. When both players are ready, everyone in the room, players and spectators alike, votes on the topic for the round.
 
-Each player's own word is hidden from them and shown to everyone else. Ask away, follow the clues; the spectators watch both words and keep the secret.
+## Pick their word
 
-<p align="center"><img src="assets/elim-play-table-20261114.png" width="100%" alt="The spectator view of a round: Ask away. Follow the clues. Haneul's word, Giraffe, hidden from Haneul; Bada's word, Penguin, hidden from Bada; the players and spectators listed beside them."></p>
+<img src="assets/elim-play-feature-2-20261203.png" width="100%" alt="Pick their word. A player types Penguin as the word for the other player to guess, then the round in play: their own word shows as three question marks while the other player's word, Penguin, is visible.">
 
-## Then both cards turn
+Each player secretly chooses the word the other must guess. Spectators see both words on their screens and keep the secret.
 
-When a player guesses, the other judges, and the game reveals both words to everyone.
+## Ask away
 
-<p align="center"><img src="assets/elim-play-results-20261114.png" width="100%" alt="The results: That's round 1! Haneul got it! Both players' words, Giraffe and Penguin, now visible to everyone, with the rounds won beside them."></p>
+<img src="assets/elim-play-feature-3-20261203.png" width="100%" alt="Ask away. The guess dialog with Giraffe typed in, and the end of the round: Haneul's word Giraffe and Bada's word Penguin, both visible, with Haneul on one win.">
 
-<p align="center"><sub>Made-up players in a local run. The event name on screen is the game's own default.</sub></p>
+Players ask yes-or-no questions out loud and send a guess whenever they are ready. The other player judges it, or the host if that player is watching; then both cards turn and the room counts the wins.
 
 ## Development status
 
-Elim Play is live at [elimplay.pages.dev](https://elimplay.pages.dev), in Korean and English. The source code is private.
+Elim Play is live at [elimplay.pages.dev](https://elimplay.pages.dev), in Korean and English, built for the Elim youth outreach festival. The source code is private.
+
+<details>
+<summary>About the film and the pictures</summary>
+
+The screens on this page are Elim Play's own interface from its newest code, recorded on 14 November 2026 in a local run with three browsers playing one sample round: Haneul and Bada as players, Byeol watching. No live room was used. The film adds the paper ground, the type, phone and browser frames, a cursor and coral rings; its sound is synthesized for this film. Rendered 3 December 2026.
+
+</details>
 
 ---
 
-[More projects by Hyunjun Kim](https://github.com/EricEremos) · [Get in touch](https://www.linkedin.com/in/ericmos/)
+[More projects by Hyunjun (Eric) Kim](https://github.com/EricEremos) · [Portfolio](https://eric-kim.pages.dev/) · [LinkedIn](https://www.linkedin.com/in/ericmos/)

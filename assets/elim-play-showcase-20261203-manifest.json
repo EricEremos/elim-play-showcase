@@ -1,0 +1,38 @@
+{
+ "edition": "20261203 showcase",
+ "source_pictures": "Elim Play (elim-game, newest source 7 Nov 2026) recorded 14 Nov 2026 in a local run with three browsers and a sample round",
+ "files": {
+  "elim-play-feature-1-20261203.png": {
+   "bytes": 373718,
+   "sha256": "e5bf9517c951fc42a5b5d4e11e4883f280139f3f1dde17f0cc537d6448483c84"
+  },
+  "elim-play-feature-2-20261203.png": {
+   "bytes": 339559,
+   "sha256": "0b43423d6ffdd7798bdc2566a6282e5a48ffda0a3bf04f40e3d7c092cfcaa179"
+  },
+  "elim-play-feature-3-20261203.png": {
+   "bytes": 338601,
+   "sha256": "1c752bee46c27061d8b3201d7332875a7978f7bca24bbcfe8f5c8e00de2563fb"
+  },
+  "elim-play-film-20261203-9x16.mp4": {
+   "bytes": 13542831,
+   "sha256": "5e6e8fa2e006262d8efc7a1d51f05619808bf9c70781c6280a7126760318621b"
+  },
+  "elim-play-film-20261203.mp4": {
+   "bytes": 13351699,
+   "sha256": "12a81037af91c9a7c8d34b1c634aea6b7d1294498f3806db8930b8dcdfabde73"
+  },
+  "elim-play-hero-20261203.png": {
+   "bytes": 178841,
+   "sha256": "c33165c0430a928f7440df4008295b390ba8f2fdd2ad487c62600bfc58eb61b7"
+  },
+  "elim-play-poster-20261203.png": {
+   "bytes": 273695,
+   "sha256": "5da172964b1083f7e32dd3416ab9c7e24d92851da9323ce8bb238aaa0cf3f711"
+  },
+  "elim-play-teaser-20261203.gif": {
+   "bytes": 3624487,
+   "sha256": "a8adf56bb1b3fd6793bbcc9337fa086d3104a612759b7434a58564f168a44c71"
+  }
+ }
+}
