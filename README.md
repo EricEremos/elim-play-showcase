@@ -24,9 +24,9 @@ Each player secretly chooses the word the other must guess. Spectators see both 
 
 Players ask yes-or-no questions out loud and send a guess whenever they are ready. The other player judges it, or the host if that player is watching; then both cards turn and the room counts the wins.
 
-## Development status
+## Availability
 
-Elim Play is live at [elimplay.pages.dev](https://elimplay.pages.dev), in Korean and English, built for the Elim youth outreach festival. The source code is private.
+Elim Play is live at [elimplay.pages.dev](https://elimplay.pages.dev), in Korean and English, built for the Elim youth outreach festival.
 
 <details>
 <summary>About the film and the pictures</summary>
